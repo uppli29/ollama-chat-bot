@@ -1,0 +1,6 @@
+ollama>=0.3.2
+chromadb>=0.5.3
+rich>=13.7.1
+python-dotenv>=1.0.1
+umap-learn
+seaborn
